@@ -41,7 +41,7 @@
     'https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.min.js'
   ];
 
-  // Phân quyền trình độ theo từng trang web (B1 không vào B2, B2 không vào B1)
+  // Phân quyền trình độ theo từng trang web (B1 / B2 / TOEIC tách biệt tuyệt đối; riêng pronunciation mở cho cả 3 khóa)
   var SITE_LEVEL_MAP = {
     'vstepspeakingpart1b1': 'B1',
     'speakingpart2b1': 'B1',
@@ -58,7 +58,14 @@
     'vstepwritingtask1practice-b2': 'B2',
     'writingtask1practice-b2nangcao': 'B2',
     'vstepwritingtask2b2': 'B2',
-    'vstepwritingpractice-b2': 'B2'
+    'vstepwritingpractice-b2': 'B2',
+
+    'toeiclistening': 'TOEIC',
+    'toeicreadingpart5': 'TOEIC',
+    'toeicwriting': 'TOEIC',
+    'toeicplacementtest': 'TOEIC',
+
+    'pronunciation': 'ALL'
   };
 
   var currentScript = document.currentScript;
@@ -2443,8 +2450,19 @@
     if (sso.studentName && sso.classCode) {
       var reqLevel = SITE_LEVEL_MAP[SITE_ID] || 'BOTH';
       var stLevel = String(sso.level || '').toUpperCase();
-      if ((reqLevel === 'B1' || reqLevel === 'B2') && (stLevel === 'B1' || stLevel === 'B2') && reqLevel !== stLevel) {
-        mountLevelLockOverlay(reqLevel, stLevel, sso.studentName, sso.classCode);
+      var levelAllowed = true;
+      if (reqLevel === 'ALL') {
+        levelAllowed = true;
+      } else if (reqLevel === 'TOEIC') {
+        levelAllowed = (stLevel === 'TOEIC');
+      } else if (reqLevel === 'BOTH') {
+        levelAllowed = (stLevel === 'B1' || stLevel === 'B2');
+      } else if (reqLevel === 'B1' || reqLevel === 'B2') {
+        levelAllowed = (stLevel === reqLevel);
+      }
+      if (stLevel && !levelAllowed) {
+        var displayReq = reqLevel === 'BOTH' ? 'VSTEP (B1 / B2)' : reqLevel;
+        mountLevelLockOverlay(displayReq, stLevel, sso.studentName, sso.classCode);
         return;
       }
 
