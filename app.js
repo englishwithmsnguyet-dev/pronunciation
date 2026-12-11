@@ -5149,10 +5149,10 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
           </div>
 
-          <!-- THANH CHỌN 4 ĐỀ THI THỰC HÀNH -->
+          <!-- THANH CHỌN CÁC ĐỀ THI THỰC HÀNH -->
           <div>
             <div style="font-family:var(--font-heading); font-weight:800; font-size:0.88rem; color:#475569; text-transform:uppercase; margin-bottom:8px; letter-spacing:0.5px;">
-              Chọn Đề Luyện Tập (4 Đề Khảo Thí Collins):
+              Chọn Đề Luyện Tập (${practices.length} Đề Khảo Thí Collins):
             </div>
             <div class="practice-nav-pills">
               ${practices.map(p => `

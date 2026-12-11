@@ -2084,7 +2084,7 @@ window.INTONATION_DATA = {
   // =========================================================================
   toeicPractice: {
     title: "Luyện Đề Thực Chiến: TOEIC Speaking Questions 1–2",
-    subtitle: "Áp dụng toàn diện 5 kỹ năng: Ngữ điệu, Trọng âm câu, Ngắt nghỉ theo dấu câu, Phân cụm tư duy và Nối âm vào 4 bài đọc khảo thí thực tế.",
+    subtitle: "Áp dụng toàn diện 5 kỹ năng: Ngữ điệu, Trọng âm câu, Ngắt nghỉ theo dấu câu, Phân cụm tư duy và Nối âm vào 6 bài đọc khảo thí thực tế.",
     examInfo: {
       part: "Questions 1–2: Read a Text Aloud",
       directions: "In this part, you will read a text aloud. You will have 45 seconds to prepare and 45 seconds to read the text aloud.",
@@ -2509,6 +2509,161 @@ window.INTONATION_DATA = {
           { word: "connecting bus", ipa: "/kəˈnektɪŋ bʌs/", pos: "n", meaning: "xe buýt nối tuyến" },
           { word: "station", ipa: "/ˈsteɪʃən/", pos: "n", meaning: "nhà ga, trạm trung chuyển" },
           { word: "arrive", ipa: "/əˈraɪv/", pos: "v", meaning: "đến nơi" }
+        ]
+      },
+      {
+        id: "practice_5",
+        num: 5,
+        badge: "Get Ready • Text 1",
+        title: "PRACTICE 05: Hội Nghị Đào Tạo Tiếp Thị (New Marketers Conference)",
+        trackInfo: "Collins Track 01-02.32 (Get Ready - Text 1)",
+        audioUrl: "audio/collins/collins_practice_yorktown_conference.mp3",
+        rawText: "Welcome to sunny Yorktown and thank you for joining us today at our first national New Marketers training conference. Please make sure to check in at the booth so that we can record your attendance. The trainers will be on hand to conduct tours of the facilities. You will be given a training handbook and a new employee packet. At the end of today’s training session, we’ll be handing out surveys. Does anyone have any questions?",
+        markedDisplay: `Welcome to sunny Yorktown <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and thank you for joining us today <span class="pause-pill-light">/</span> at our first national New Marketers training conference. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please make sure to check in at the booth <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> so that we can record your attendance. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> The trainers will be on hand <span class="pause-pill-light">/</span> to conduct tours of the facilities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> You will be given a training handbook <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and a new employee packet. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> At the end of today’s training session <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll be handing out surveys. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Does anyone have any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`,
+        chunkedSentences: [
+          {
+            text: "Welcome to sunny Yorktown ↗ | and thank you for joining us today | at our first national New Marketers training conference ↘",
+            note: "Lời chào mở đầu nâng giọng thân thiện ở 'Yorktown ↗'; lưu ý âm /θ/ trong 'thank you', âm /ʃ/ (sh) trong 'national' /ˈnæʃənəl/, trọng âm âm 1 ở 'Marketers' và 'conference' (âm /s/ cuối).",
+            speechText: "Welcome to sunny Yorktown and thank you for joining us today at our first national New Marketers training conference.",
+            audioUrl: "audio/collins/sentences/practice_5_sent_0.mp3",
+            startTime: 11.45,
+            endTime: 19.35,
+            markedHtml: `Welcome to sunny Yorktown <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and thank you for joining us today <span class="pause-pill-light">/</span> at our first national New Marketers training conference. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "Please make sure to check in at the booth ↗ | so that we can record your attendance ↘",
+            note: "Nâng nhẹ cuối vế 1 ở 'booth ↗' (rõ âm /θ/ cuối); lưu ý động từ 'record' nhấn âm 2 /rɪˈkɔːrd/ (khác danh từ /ˈrekərd/), 'attendance' nhấn âm 2 /əˈtendəns/.",
+            speechText: "Please make sure to check in at the booth so that we can record your attendance.",
+            audioUrl: "audio/collins/sentences/practice_5_sent_1.mp3",
+            startTime: 19.90,
+            endTime: 24.30,
+            markedHtml: `Please make sure to check in at the booth <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> so that we can record your attendance. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "The trainers will be on hand | to conduct tours of the facilities ↘",
+            note: "Ngắt 1 nhịp nhẹ trước cụm mục đích 'to conduct...'; động từ 'conduct' nhấn âm 2 /kənˈdʌkt/, 'facilities' nhấn âm 2 /fəˈsɪlətiz/ và hạ giọng cuối câu.",
+            speechText: "The trainers will be on hand to conduct tours of the facilities.",
+            audioUrl: "audio/collins/sentences/practice_5_sent_2.mp3",
+            startTime: 24.75,
+            endTime: 28.25,
+            markedHtml: `The trainers will be on hand <span class="pause-pill-light">/</span> to conduct tours of the facilities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "You will be given a training handbook ↗ | and a new employee packet ↘",
+            note: "Liệt kê 2 vật phẩm: nâng giọng nhẹ ở 'handbook ↗' (nhấn âm 1), hạ giọng chốt ở 'packet ↘' (nhấn âm 1); lưu ý 'employee' nhấn âm 2 /ɪmˈplɔɪ.iː/.",
+            speechText: "You will be given a training handbook and a new employee packet.",
+            audioUrl: "audio/collins/sentences/practice_5_sent_3.mp3",
+            startTime: 28.75,
+            endTime: 32.40,
+            markedHtml: `You will be given a training handbook <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and a new employee packet. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "At the end of today’s training session ↗, | we’ll be handing out surveys ↘",
+            note: "Cụm thời gian mở đầu lên giọng nhẹ ở 'session ↗' (âm /ʃ/ sh trong 'session' /ˈseʃən/); danh từ 'surveys' nhấn âm 1 /ˈsɝːveɪz/ và hạ giọng dứt câu.",
+            speechText: "At the end of today's training session, we'll be handing out surveys.",
+            audioUrl: "audio/collins/sentences/practice_5_sent_4.mp3",
+            startTime: 33.05,
+            endTime: 37.20,
+            markedHtml: `At the end of today’s training session <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll be handing out surveys. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "Does anyone have any questions ↗?",
+            note: "Câu hỏi Yes/No kết bài lên giọng rõ ở cuối (questions ↗?); lưu ý âm /tʃ/ (ch) trong 'questions' /ˈkwestʃənz/ và nhấn âm 1 ở 'anyone'.",
+            speechText: "Does anyone have any questions?",
+            audioUrl: "audio/collins/sentences/practice_5_sent_5.mp3",
+            startTime: 37.70,
+            endTime: 39.40,
+            markedHtml: `Does anyone have any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
+          }
+        ],
+        vocabulary: [
+          { word: "national", ipa: "/ˈnæʃənəl/", pos: "adj", meaning: "thuộc quốc gia, toàn quốc (chú ý âm /ʃ/)" },
+          { word: "marketer", ipa: "/ˈmɑːrkətər/", pos: "n", meaning: "nhân viên tiếp thị" },
+          { word: "conference", ipa: "/ˈkɑːnfərəns/", pos: "n", meaning: "hội nghị, hội thảo (âm /s/ cuối)" },
+          { word: "check in", ipa: "/tʃek ˈɪn/", pos: "v phr", meaning: "làm thủ tục đăng ký, điểm danh" },
+          { word: "booth", ipa: "/buːθ/", pos: "n", meaning: "quầy, gian hàng (âm /θ/ cuối)" },
+          { word: "record", ipa: "/rɪˈkɔːrd/", pos: "v", meaning: "ghi nhận, ghi chép (động từ nhấn âm 2)" },
+          { word: "attendance", ipa: "/əˈtendəns/", pos: "n", meaning: "sự có mặt, điểm danh" },
+          { word: "on hand", ipa: "/ɑːn ˈhænd/", pos: "phr", meaning: "có mặt sẵn sàng hỗ trợ" },
+          { word: "conduct", ipa: "/kənˈdʌkt/", pos: "v", meaning: "tiến hành, hướng dẫn (động từ nhấn âm 2)" },
+          { word: "facilities", ipa: "/fəˈsɪlətiz/", pos: "n", meaning: "cơ sở vật chất, trang thiết bị" },
+          { word: "handbook", ipa: "/ˈhændbʊk/", pos: "n", meaning: "sổ tay hướng dẫn" },
+          { word: "employee", ipa: "/ɪmˈplɔɪ.iː/", pos: "n", meaning: "nhân viên" },
+          { word: "training session", ipa: "/ˈtreɪnɪŋ ˈseʃən/", pos: "n", meaning: "buổi tập huấn, phiên đào tạo (âm /ʃ/)" },
+          { word: "survey", ipa: "/ˈsɝːveɪ/", pos: "n", meaning: "bảng khảo sát (danh từ nhấn âm 1)" }
+        ]
+      },
+      {
+        id: "practice_6",
+        num: 6,
+        badge: "Get Ready • Text 2",
+        title: "PRACTICE 06: Dịch Vụ Tìm Chỗ Đậu Xe (Stop and Park)",
+        trackInfo: "Collins Track 01-02.33 (Get Ready - Text 2)",
+        audioUrl: "audio/collins/collins_practice_stop_and_park.mp3",
+        rawText: "Have you ever been late for work or an appointment because you couldn’t find a parking space? If you said yes, then Stop and Park is the answer to all your parking problems. Just call us or go online and tell us your car size and model, give us the address of your destination, and your estimated time of arrival. We’ll find a parking space for your car within walking distance and hold it for you until you arrive. For your parking needs, Stop and Park is your best bet!",
+        markedDisplay: `Have you ever been late for work or an appointment <span class="pause-pill-light">/</span> because you couldn’t find a parking space <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span> If you said yes <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> then Stop and Park is the answer <span class="pause-pill-light">/</span> to all your parking problems. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Just call us or go online <span class="pause-pill-light">/</span> and tell us your car size and model <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> give us the address of your destination <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and your estimated time of arrival. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We’ll find a parking space for your car within walking distance <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and hold it for you until you arrive. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> For your parking needs <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Stop and Park is your best bet! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
+        chunkedSentences: [
+          {
+            text: "Have you ever been late for work or an appointment | because you couldn’t find a parking space ↗?",
+            note: "Câu hỏi Yes/No mở bài lên giọng rõ ở cuối 'parking space ↗?'; lưu ý 'appointment' nhấn âm 2 /əˈpɔɪntmənt/ và phát âm rõ âm /r/ trong 'parking' (không nhầm với /l/).",
+            speechText: "Have you ever been late for work or an appointment because you couldn't find a parking space?",
+            audioUrl: "audio/collins/sentences/practice_6_sent_0.mp3",
+            startTime: 11.00,
+            endTime: 16.25,
+            markedHtml: `Have you ever been late for work or an appointment <span class="pause-pill-light">/</span> because you couldn’t find a parking space <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "If you said yes ↗, | then Stop and Park is the answer | to all your parking problems ↘",
+            note: "Mệnh đề điều kiện 'If you said yes ↗,' lên giọng dẫn dắt; lưu ý từ 'answer' có chữ 'w' câm (/ˈænsər/), 'problems' nhấn âm 1 và hạ giọng dứt câu.",
+            speechText: "If you said yes, then Stop and Park is the answer to all your parking problems.",
+            audioUrl: "audio/collins/sentences/practice_6_sent_1.mp3",
+            startTime: 16.70,
+            endTime: 22.65,
+            markedHtml: `If you said yes <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> then Stop and Park is the answer <span class="pause-pill-light">/</span> to all your parking problems. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "Just call us or go online | and tell us your car size and model ↗, | give us the address of your destination ↗, | and your estimated time of arrival ↘",
+            note: "Chuỗi liệt kê 3 thông tin: lên giọng ở 'model ↗,' và 'destination ↗,' (âm /ʃ/ sh), chốt hạ giọng ở 'arrival ↘' (chú ý phát âm /r/ rồi đến /l/ trong 'arrival' /əˈraɪvəl/, 'estimated' nhấn âm 1).",
+            speechText: "Just call us or go online and tell us your car size and model, give us the address of your destination, and your estimated time of arrival.",
+            audioUrl: "audio/collins/sentences/practice_6_sent_2.mp3",
+            startTime: 23.25,
+            endTime: 33.80,
+            markedHtml: `Just call us or go online <span class="pause-pill-light">/</span> and tell us your car size and model <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> give us the address of your destination <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and your estimated time of arrival. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "We’ll find a parking space for your car within walking distance ↗ | and hold it for you until you arrive ↘",
+            note: "Chia câu ghép thành 2 cụm ý rõ ràng tại liên từ 'and'; lưu ý 'distance' nhấn âm 1 /ˈdɪstəns/, 'arrive' nhấn âm 2 /əˈraɪv/ (phát âm chuẩn /r/, tránh nhầm /l/).",
+            speechText: "We'll find a parking space for your car within walking distance and hold it for you until you arrive.",
+            audioUrl: "audio/collins/sentences/practice_6_sent_3.mp3",
+            startTime: 34.20,
+            endTime: 41.15,
+            markedHtml: `We’ll find a parking space for your car within walking distance <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and hold it for you until you arrive. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          },
+          {
+            text: "For your parking needs ↗, | Stop and Park is your best bet! ↘",
+            note: "Cụm giới từ mở đầu 'For your parking needs ↗,' lên giọng tạo điểm nhấn, chốt slogan quảng cáo đầy thuyết phục ở 'best bet! ↘'.",
+            speechText: "For your parking needs, Stop and Park is your best bet!",
+            audioUrl: "audio/collins/sentences/practice_6_sent_4.mp3",
+            startTime: 41.75,
+            endTime: 46.05,
+            markedHtml: `For your parking needs <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Stop and Park is your best bet! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+          }
+        ],
+        vocabulary: [
+          { word: "appointment", ipa: "/əˈpɔɪntmənt/", pos: "n", meaning: "cuộc hẹn" },
+          { word: "parking space", ipa: "/ˈpɑːrkɪŋ speɪs/", pos: "n", meaning: "chỗ đậu xe (rõ âm /r/)" },
+          { word: "answer", ipa: "/ˈænsər/", pos: "n", meaning: "câu trả lời, giải pháp (câm chữ w)" },
+          { word: "problem", ipa: "/ˈprɑːbləm/", pos: "n", meaning: "vấn đề, rắc rối" },
+          { word: "go online", ipa: "/ɡoʊ ˈɑːnlaɪn/", pos: "v phr", meaning: "truy cập trực tuyến" },
+          { word: "model", ipa: "/ˈmɑːdl/", pos: "n", meaning: "mẫu xe, đời xe" },
+          { word: "address", ipa: "/ˈædres/", pos: "n", meaning: "địa chỉ" },
+          { word: "destination", ipa: "/ˌdestɪˈneɪʃən/", pos: "n", meaning: "điểm đến (âm /ʃ/)" },
+          { word: "estimated", ipa: "/ˈestɪmeɪtɪd/", pos: "adj", meaning: "ước tính, dự kiến" },
+          { word: "arrival", ipa: "/əˈraɪvəl/", pos: "n", meaning: "sự đến nơi (âm /r/ trước /l/)" },
+          { word: "walking distance", ipa: "/ˈwɔːkɪŋ ˈdɪstəns/", pos: "n", meaning: "khoảng cách đi bộ được" },
+          { word: "hold", ipa: "/hoʊld/", pos: "v", meaning: "giữ chỗ" },
+          { word: "arrive", ipa: "/əˈraɪv/", pos: "v", meaning: "đến nơi (rõ âm /r/)" },
+          { word: "best bet", ipa: "/best bet/", pos: "n phr", meaning: "lựa chọn tốt nhất, đáng tin cậy nhất" }
         ]
       }
     ]
