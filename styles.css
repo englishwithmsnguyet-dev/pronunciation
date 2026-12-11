@@ -4730,19 +4730,30 @@ button, select, input {
 }
 
 .practice-nav-pills {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
-  flex-wrap: wrap;
   background: #F1F5F9;
   padding: 8px;
   border-radius: var(--radius-md);
   border: 1px solid #E2E8F0;
 }
 
+@media (max-width: 900px) {
+  .practice-nav-pills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .practice-nav-pills {
+    grid-template-columns: 1fr;
+  }
+}
+
 .practice-nav-btn {
-  flex: 1;
-  min-width: 180px;
-  padding: 10px 16px;
+  width: 100%;
+  padding: 12px 16px;
   background: #FFFFFF;
   border: 1px solid #CBD5E1;
   border-radius: var(--radius-sm);
@@ -4753,7 +4764,7 @@ button, select, input {
   cursor: pointer;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
   text-align: left;
   transition: all 0.2s ease;
 }
