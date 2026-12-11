@@ -5273,6 +5273,23 @@ document.addEventListener("DOMContentLoaded", () => {
             `}
           </div>
 
+          <!-- BẢN DỊCH CHUẨN TIẾNG VIỆT (VIETNAMESE TRANSLATION CARD) -->
+          ${currentPractice.vietnameseTranslation ? `
+            <div style="background:linear-gradient(135deg, #FFFFFF, #F8FAFC); border:1px solid #BFDBFE; border-left:4px solid #2563EB; border-radius:var(--radius-md); padding:16px 22px; box-shadow:0 2px 8px rgba(37,99,235,0.06);">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+                <div style="font-family:var(--font-heading); font-weight:800; font-size:0.95rem; color:#1E3A8A; display:flex; align-items:center; gap:8px;">
+                  <span>🇻🇳</span> Bản Dịch Chuẩn Tham Khảo
+                </div>
+                <button id="togglePracticeTranslationBtn" style="background:#EFF6FF; color:#1D4ED8; border:1px solid #93C5FD; padding:5px 12px; border-radius:6px; font-weight:700; font-size:0.78rem; cursor:pointer; display:inline-flex; align-items:center; gap:5px; transition:all 0.2s;" onclick="IntonationManager.togglePracticeTranslation()">
+                  ${this.showPracticeTranslation !== false ? '🙈 Ẩn bản dịch' : '👁️ Hiện bản dịch'}
+                </button>
+              </div>
+              <div id="practiceTranslationBody" style="display:${this.showPracticeTranslation !== false ? 'block' : 'none'}; margin-top:10px; padding-top:10px; border-top:1px dashed #DBEAFE; font-size:0.94rem; line-height:1.75; color:#334155;">
+                ${currentPractice.vietnameseTranslation}
+              </div>
+            </div>
+          ` : ""}
+
           <!-- PHÂN TÍCH CHI TIẾT TỪNG CÂU & HƯỚNG DẪN SƯ PHẠM (SENTENCE-BY-SENTENCE BREAKDOWN) -->
           <div style="background:#FFFFFF; border:1px solid #CBD5E1; border-radius:var(--radius-md); padding:22px 24px; box-shadow:0 1px 3px rgba(0,0,0,0.04);">
             <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; flex-wrap:wrap; gap:8px;">
@@ -5952,8 +5969,21 @@ document.addEventListener("DOMContentLoaded", () => {
     currentPracticePlaying: null,
     currentPracticeRate: 1.0,
     hoverSpeakEnabled: true,
+    showPracticeTranslation: true,
     hoverTimer: null,
     currentHoveredEl: null,
+
+    togglePracticeTranslation() {
+      this.showPracticeTranslation = this.showPracticeTranslation === false;
+      const body = document.getElementById("practiceTranslationBody");
+      const btn = document.getElementById("togglePracticeTranslationBtn");
+      if (body) {
+        body.style.display = this.showPracticeTranslation ? "block" : "none";
+      }
+      if (btn) {
+        btn.innerHTML = this.showPracticeTranslation ? "🙈 Ẩn bản dịch" : "👁️ Hiện bản dịch";
+      }
+    },
 
     selectPractice(practiceId) {
       AudioEngine.stop();
