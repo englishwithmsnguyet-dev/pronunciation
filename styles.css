@@ -4723,6 +4723,49 @@ button, select, input {
   border: 1px solid #FCA5A5;
 }
 
+/* Dấu nối âm (Linking Arc ‿) */
+.link-arc {
+  display: inline-block;
+  color: #7C3AED;
+  font-weight: 800;
+  font-size: 1.08em;
+  line-height: 1;
+  padding: 0 2px;
+  vertical-align: -2px;
+  cursor: help;
+  user-select: none;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.link-arc:hover {
+  color: #5B21B6;
+  transform: scale(1.25);
+}
+
+.exam-passage-box.hide-linking .link-arc {
+  color: transparent;
+  width: 0.28em;
+  padding: 0;
+  overflow: hidden;
+  pointer-events: none;
+  vertical-align: baseline;
+}
+
+.link-arc-legend {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #F5F3FF;
+  color: #7C3AED;
+  border: 1px solid #DDD6FE;
+  font-weight: 800;
+  font-size: 0.9rem;
+  padding: 0 7px;
+  border-radius: 4px;
+  margin: 0 2px;
+  line-height: 1.35;
+}
+
 .toeic-practice-wrapper {
   display: flex;
   flex-direction: column;

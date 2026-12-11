@@ -5202,6 +5202,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 <button id="toggleHoverSpeakBtn" style="background:${this.hoverSpeakEnabled !== false ? '#EFF6FF' : '#F8FAFC'}; color:${this.hoverSpeakEnabled !== false ? '#1D4ED8' : '#64748B'}; border:1px solid ${this.hoverSpeakEnabled !== false ? '#93C5FD' : '#CBD5E1'}; padding:6px 12px; border-radius:6px; font-weight:700; font-size:0.8rem; cursor:pointer; display:flex; align-items:center; gap:6px; transition:all 0.2s;" onclick="IntonationManager.toggleHoverSpeak()" title="Bật/Tắt tính năng rê chuột vào từ bất kỳ để nghe phát âm riêng từ đó">
                   <span>${this.hoverSpeakEnabled !== false ? '🔊' : '🔇'}</span> Rê Chuột Đọc Từ: <strong>${this.hoverSpeakEnabled !== false ? 'BẬT' : 'TẮT'}</strong>
                 </button>
+                ${this.practiceMode === 'marked' ? `
+                <!-- Nút Bật/Tắt Dấu Nối Âm -->
+                <button id="toggleLinkingBtn" style="background:${this.showLinkingMarks !== false ? '#F5F3FF' : '#F8FAFC'}; color:${this.showLinkingMarks !== false ? '#6D28D9' : '#64748B'}; border:1px solid ${this.showLinkingMarks !== false ? '#C4B5FD' : '#CBD5E1'}; padding:6px 12px; border-radius:6px; font-weight:700; font-size:0.8rem; cursor:pointer; display:flex; align-items:center; gap:6px; transition:all 0.2s;" onclick="IntonationManager.toggleLinkingMarks()" title="Bật/Tắt dấu vòng cung nối âm (‿) giữa các từ">
+                  <span>🔗</span> Nối Âm: <strong>${this.showLinkingMarks !== false ? 'BẬT' : 'TẮT'}</strong>
+                </button>
+                ` : ""}
                 <!-- Chuyển đổi chế độ: Clean đề thi vs Ký hiệu ngữ điệu -->
                 <button style="background:${this.practiceMode === 'clean' ? '#FFFFFF' : 'rgba(255,255,255,0.2)'}; color:${this.practiceMode === 'clean' ? '#1E3A8A' : '#FFFFFF'}; border:none; padding:6px 14px; border-radius:6px; font-weight:700; font-size:0.8rem; cursor:pointer;" onclick="IntonationManager.setPracticeMode('clean')">
                   📄 Đề Thi Chuẩn (ETS Mode)
@@ -5252,19 +5258,20 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
 
             <!-- Đoạn văn bài đọc đề thi (Hỗ trợ chạy chữ Karaoke theo âm thanh bản xứ) -->
-            <div class="exam-passage-box ${this.practiceMode === 'clean' ? 'clean-mode' : 'marked-mode'}">
+            <div id="examPassageBox" class="exam-passage-box ${this.practiceMode === 'clean' ? 'clean-mode' : 'marked-mode'} ${this.showLinkingMarks === false ? 'hide-linking' : ''}">
               ${this.renderPracticePassage(currentPractice)}
             </div>
 
             <!-- Chú thích ký hiệu nếu ở chế độ Marked -->
             ${this.practiceMode === 'marked' ? `
-              <div style="background:#F8FAFC; border-top:1px solid #E2E8F0; padding:10px 20px; font-size:0.78rem; color:#475569; display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+              <div style="background:#F8FAFC; border-top:1px solid #E2E8F0; padding:10px 20px; font-size:0.78rem; color:#475569; display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
                 <span><strong>Ký hiệu:</strong></span>
                 <span><span class="tone-pill-rise">↗</span> Lên giọng (Rise)</span>
                 <span><span class="tone-pill-fall">↘</span> Xuống giọng (Fall)</span>
                 <span><span class="pause-pill-light">/</span> Ngắt nhẹ (0.3s)</span>
                 <span><span class="pause-pill-heavy">//</span> Ngắt trọn vẹn (0.7s)</span>
-                <span style="margin-left:auto; color:#2563EB; font-weight:600;">💡 Rê chuột vào từ để nghe phát âm</span>
+                <span><span class="link-arc-legend">‿</span> Nối âm (Linking)</span>
+                <span style="margin-left:auto; color:#2563EB; font-weight:600;">💡 Rê chuột vào từ hoặc dấu ‿ để xem gợi ý</span>
               </div>
             ` : `
               <div style="background:#F8FAFC; border-top:1px solid #E2E8F0; padding:8px 20px; font-size:0.78rem; color:#64748B; display:flex; align-items:center; justify-content:flex-end;">
@@ -5969,9 +5976,25 @@ document.addEventListener("DOMContentLoaded", () => {
     currentPracticePlaying: null,
     currentPracticeRate: 1.0,
     hoverSpeakEnabled: true,
+    showLinkingMarks: true,
     showPracticeTranslation: true,
     hoverTimer: null,
     currentHoveredEl: null,
+
+    toggleLinkingMarks() {
+      this.showLinkingMarks = this.showLinkingMarks === false;
+      const box = document.getElementById("examPassageBox");
+      const btn = document.getElementById("toggleLinkingBtn");
+      if (box) {
+        box.classList.toggle("hide-linking", !this.showLinkingMarks);
+      }
+      if (btn) {
+        btn.style.background = this.showLinkingMarks ? "#F5F3FF" : "#F8FAFC";
+        btn.style.color = this.showLinkingMarks ? "#6D28D9" : "#64748B";
+        btn.style.borderColor = this.showLinkingMarks ? "#C4B5FD" : "#CBD5E1";
+        btn.innerHTML = `<span>🔗</span> Nối Âm: <strong>${this.showLinkingMarks ? "BẬT" : "TẮT"}</strong>`;
+      }
+    },
 
     togglePracticeTranslation() {
       this.showPracticeTranslation = this.showPracticeTranslation === false;

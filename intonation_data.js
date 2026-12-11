@@ -2107,7 +2107,7 @@ window.INTONATION_DATA = {
         audioUrl: "audio/collins/collins_practice_county_fair.mp3",
         rawText: "Good afternoon everyone, and welcome to the county fair! It’s wonderful to have you here today as we celebrate the 120th anniversary of our city. We commemorate this day with great pride. Please make sure you visit the exhibits and game booths. Later today, there will be competitive events, such as our famous pie-baking contest. I strongly suggest that you get over to the pie table early, or there might not be anything left. It is also my pleasure to introduce you to our mayor, Mr. James Moon. Mr. Moon will lead us in singing our national anthem. Then, we’ll begin the festivities.",
         vietnameseTranslation: "Chào buổi chiều tất cả mọi người, và chào mừng quý vị đến với hội chợ quận! Thật tuyệt vời khi có sự hiện diện của quý vị hôm nay trong dịp kỷ niệm 120 năm thành lập thành phố của chúng ta. Chúng ta kỷ niệm ngày này với niềm tự hào sâu sắc. Quý vị hãy nhớ ghé thăm các khu trưng bày và những gian hàng trò chơi nhé. Cuối ngày hôm nay sẽ có các sự kiện thi đấu sôi nổi, chẳng hạn như cuộc thi nướng bánh pie nổi tiếng của chúng ta. Tôi đặc biệt khuyên quý vị nên đến khu vực bàn bánh pie thật sớm, kẻo sẽ không còn gì đâu đấy. Tôi cũng rất vinh hạnh được giới thiệu với quý vị ngài thị trưởng của chúng ta, ông James Moon. Ông Moon sẽ dẫn dắt chúng ta hát quốc ca. Sau đó, chúng ta sẽ chính thức khai mạc các hoạt động lễ hội.",
-        markedDisplay: `Good afternoon everyone <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and welcome to the county fair! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> It’s wonderful to have you here today <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> as we celebrate the 120th anniversary of our city. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We commemorate this day <span class="pause-pill-light">/</span> with great pride. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please make sure you visit <span class="pause-pill-light">/</span> the exhibits <span class="tone-pill-rise">↗</span> and game booths. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Later today <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> there will be competitive events, <span class="pause-pill-light">/</span> such as our famous pie-baking contest. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> I strongly suggest <span class="pause-pill-light">/</span> that you get over to the pie table early <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> or there might not be anything left. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> It is also my pleasure <span class="pause-pill-light">/</span> to introduce you to our mayor <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Mr. James Moon. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Mr. Moon will lead us <span class="pause-pill-light">/</span> in singing our national anthem. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Then <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll begin the festivities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
+        markedDisplay: `Good<span class="link-arc" title="Nối âm C+V (/d/+/æ/): Goo-dafternoon">‿</span>afternoon<span class="link-arc" title="Nối âm C+V (/n/+/e/): afternoo-neveryone">‿</span>everyone <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and welcome to the county fair! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> It’s wonderful to have you here today <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> as we celebrate the 120th<span class="link-arc" title="Nối âm C+V (/θ/+/æ/): twentieth-anniversary">‿</span>anniversary<span class="link-arc" title="Nối âm V+V đệm /j/: anniversary-(y)of">‿</span>of<span class="link-arc" title="Nối âm C+V (/v/+/aʊ/): o-vour">‿</span>our city. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We commemorate this day <span class="pause-pill-light">/</span> with great pride. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please make sure you visit <span class="pause-pill-light">/</span> the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)exhibits">‿</span>exhibits <span class="tone-pill-rise">↗</span> and game booths. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Later today <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> there will be competitive<span class="link-arc" title="Nối âm C+V (/v/+/ɪ/): competi-tivevents">‿</span>events, <span class="pause-pill-light">/</span> such<span class="link-arc" title="Nối âm C+V (/tʃ/+/æ/): su-chas">‿</span>as<span class="link-arc" title="Nối âm C+V (/z/+/aʊ/): a-zour">‿</span>our famous pie-baking contest. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> I strongly suggest <span class="pause-pill-light">/</span> that you get<span class="link-arc" title="Nối âm C+V (Flap-T): ge-dover">‿</span>over to the pie table early <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> or there might not be<span class="link-arc" title="Nối âm V+V đệm /j/: be-(y)anything">‿</span>anything left. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> It<span class="link-arc" title="Nối âm C+V (Flap-T): I-dis">‿</span>is<span class="link-arc" title="Nối âm C+V (/z/+/ɔː/): i-zalso">‿</span>also my pleasure <span class="pause-pill-light">/</span> to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)introduce">‿</span>introduce you to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)our">‿</span>our mayor <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Mr. James Moon. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Mr. Moon will lead<span class="link-arc" title="Nối âm C+V (/d/+/ʌ/): lea-dus">‿</span>us <span class="pause-pill-light">/</span> in singing our national<span class="link-arc" title="Nối âm C+V (/l/+/æ/): nationa-lanthem">‿</span>anthem. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Then <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll begin the festivities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
         chunkedSentences: [
           {
             text: "Good afternoon everyone ↗, | and welcome to the county fair! ↘",
@@ -2116,7 +2116,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_1_sent_0.mp3",
             startTime: 12.20,
             endTime: 16.15,
-            markedHtml: `Good afternoon everyone <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and welcome to the county fair! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Good<span class="link-arc" title="Nối âm C+V (/d/+/æ/): Goo-dafternoon">‿</span>afternoon<span class="link-arc" title="Nối âm C+V (/n/+/e/): afternoo-neveryone">‿</span>everyone <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and welcome to the county fair! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "It’s wonderful to have you here today ↗ | as we celebrate the 120th anniversary of our city ↘",
@@ -2125,7 +2125,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_1_sent_1.mp3",
             startTime: 16.50,
             endTime: 23.50,
-            markedHtml: `It’s wonderful to have you here today <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> as we celebrate the 120th anniversary of our city. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `It’s wonderful to have you here today <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> as we celebrate the 120th<span class="link-arc" title="Nối âm C+V (/θ/+/æ/): twentieth-anniversary">‿</span>anniversary<span class="link-arc" title="Nối âm V+V đệm /j/: anniversary-(y)of">‿</span>of<span class="link-arc" title="Nối âm C+V (/v/+/aʊ/): o-vour">‿</span>our city. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "We commemorate this day | with great pride ↘",
@@ -2143,7 +2143,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_1_sent_3.mp3",
             startTime: 27.70,
             endTime: 31.15,
-            markedHtml: `Please make sure you visit <span class="pause-pill-light">/</span> the exhibits <span class="tone-pill-rise">↗</span> and game booths. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Please make sure you visit <span class="pause-pill-light">/</span> the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)exhibits">‿</span>exhibits <span class="tone-pill-rise">↗</span> and game booths. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Later today ↗, | there will be competitive events, | such as our famous pie-baking contest ↘",
@@ -2152,7 +2152,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_1_sent_4.mp3",
             startTime: 31.65,
             endTime: 37.75,
-            markedHtml: `Later today <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> there will be competitive events, <span class="pause-pill-light">/</span> such as our famous pie-baking contest. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Later today <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> there will be competitive<span class="link-arc" title="Nối âm C+V (/v/+/ɪ/): competi-tivevents">‿</span>events, <span class="pause-pill-light">/</span> such<span class="link-arc" title="Nối âm C+V (/tʃ/+/æ/): su-chas">‿</span>as<span class="link-arc" title="Nối âm C+V (/z/+/aʊ/): a-zour">‿</span>our famous pie-baking contest. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "I strongly suggest | that you get over to the pie table early ↗, | or there might not be anything left ↘",
@@ -2161,7 +2161,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_1_sent_5.mp3",
             startTime: 38.30,
             endTime: 45.05,
-            markedHtml: `I strongly suggest <span class="pause-pill-light">/</span> that you get over to the pie table early <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> or there might not be anything left. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `I strongly suggest <span class="pause-pill-light">/</span> that you get<span class="link-arc" title="Nối âm C+V (Flap-T): ge-dover">‿</span>over to the pie table early <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> or there might not be<span class="link-arc" title="Nối âm V+V đệm /j/: be-(y)anything">‿</span>anything left. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "It is also my pleasure | to introduce you to our mayor ↗, | Mr. James Moon ↘",
@@ -2170,7 +2170,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_1_sent_6.mp3",
             startTime: 45.50,
             endTime: 51.00,
-            markedHtml: `It is also my pleasure <span class="pause-pill-light">/</span> to introduce you to our mayor <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Mr. James Moon. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `It<span class="link-arc" title="Nối âm C+V (Flap-T): I-dis">‿</span>is<span class="link-arc" title="Nối âm C+V (/z/+/ɔː/): i-zalso">‿</span>also my pleasure <span class="pause-pill-light">/</span> to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)introduce">‿</span>introduce you to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)our">‿</span>our mayor <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Mr. James Moon. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Mr. Moon will lead us | in singing our national anthem ↘",
@@ -2179,7 +2179,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_1_sent_7.mp3",
             startTime: 51.35,
             endTime: 54.75,
-            markedHtml: `Mr. Moon will lead us <span class="pause-pill-light">/</span> in singing our national anthem. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Mr. Moon will lead<span class="link-arc" title="Nối âm C+V (/d/+/ʌ/): lea-dus">‿</span>us <span class="pause-pill-light">/</span> in singing our national<span class="link-arc" title="Nối âm C+V (/l/+/æ/): nationa-lanthem">‿</span>anthem. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Then ↗, | we’ll begin the festivities ↘",
@@ -2217,7 +2217,7 @@ window.INTONATION_DATA = {
         audioUrl: "audio/collins/collins_practice_extreme_sports.mp3",
         rawText: "Are you ready for an adventure? Extreme Sports Center offers the latest in adventurous outdoor sports—skydiving, hang gliding, scuba diving, or rock climbing. We can expedite the process of getting you a scuba diving permit and train you to dive in just a few intensive sessions. Our specialized training sessions with expert instructors will give you all the basics. We also organize packages for extreme sport vacations. So wherever you want to go, we’ll take you there! Go Extreme!",
         vietnameseTranslation: "Bạn đã sẵn sàng cho một chuyến phiêu lưu chưa? Trung Tâm Thể Thao Mạo Hiểm mang đến những bộ môn thể thao ngoài trời mạo hiểm mới nhất — nhảy dù, lượn diều, lặn biển có bình dưỡng khí hay leo núi đá. Chúng tôi có thể đẩy nhanh quy trình cấp giấy phép lặn biển cho bạn và huấn luyện bạn lặn thành thạo chỉ trong vài buổi học chuyên sâu. Các khóa đào tạo chuyên biệt cùng đội ngũ huấn luyện viên giàu kinh nghiệm của chúng tôi sẽ trang bị cho bạn toàn bộ kiến thức nền tảng. Chúng tôi cũng tổ chức các gói du lịch nghỉ dưỡng kết hợp thể thao mạo hiểm. Vì vậy, bất cứ nơi đâu bạn muốn đến, chúng tôi sẽ đưa bạn tới đó! Hãy chinh phục giới hạn cùng Go Extreme!",
-        markedDisplay: `Are you ready for an adventure <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span> Extreme Sports Center <span class="pause-pill-light">/</span> offers the latest in adventurous outdoor sports — <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> skydiving <span class="tone-pill-rise">↗</span>, hang gliding <span class="tone-pill-rise">↗</span>, scuba diving <span class="tone-pill-rise">↗</span>, or rock climbing. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We can expedite the process <span class="pause-pill-light">/</span> of getting you a scuba diving permit <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and train you to dive <span class="pause-pill-light">/</span> in just a few intensive sessions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Our specialized training sessions <span class="pause-pill-light">/</span> with expert instructors <span class="pause-pill-light">/</span> will give you all the basics. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We also organize packages <span class="pause-pill-light">/</span> for extreme sport vacations. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> So wherever you want to go <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll take you there! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Go Extreme! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
+        markedDisplay: `Are you ready for<span class="link-arc" title="Nối âm C+V (/r/+/ə/): fo-ran">‿</span>an<span class="link-arc" title="Nối âm C+V (/n/+/ə/): a-nadventure">‿</span>adventure <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span> Extreme Sports Center <span class="pause-pill-light">/</span> offers the latest<span class="link-arc" title="Nối âm C+V (/t/+/ɪ/): lates-tin">‿</span>in<span class="link-arc" title="Nối âm C+V (/n/+/ə/): i-nadventurous">‿</span>adventurous<span class="link-arc" title="Nối âm C+V (/s/+/aʊ/): adventurou-soutdoor">‿</span>outdoor sports — <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> skydiving <span class="tone-pill-rise">↗</span>, hang gliding <span class="tone-pill-rise">↗</span>, scuba diving <span class="tone-pill-rise">↗</span>, or rock climbing. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We can<span class="link-arc" title="Nối âm C+V (/n/+/e/): ca-nexpedite">‿</span>expedite the process <span class="pause-pill-light">/</span> of getting you a scuba diving permit <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and train you to dive <span class="pause-pill-light">/</span> in just<span class="link-arc" title="Nối âm C+V (/t/+/ə/): jus-ta">‿</span>a few<span class="link-arc" title="Nối âm V+V đệm /w/: few-(w)intensive">‿</span>intensive sessions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Our specialized training sessions <span class="pause-pill-light">/</span> with<span class="link-arc" title="Nối âm C+V (/ð/+/e/): wi-thexpert">‿</span>expert<span class="link-arc" title="Nối âm C+V (/t/+/ɪ/): exper-tinstructors">‿</span>instructors <span class="pause-pill-light">/</span> will give you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)all">‿</span>all the basics. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We<span class="link-arc" title="Nối âm V+V đệm /j/: We-(y)also">‿</span>also<span class="link-arc" title="Nối âm V+V đệm /w/: also-(w)organize">‿</span>organize packages <span class="pause-pill-light">/</span> for<span class="link-arc" title="Nối âm C+V (/r/+/ɪ/): fo-rextreme">‿</span>extreme sport vacations. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> So wherever you want to go <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll take you there! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Go<span class="link-arc" title="Nối âm V+V đệm /w/: Go-(w)Extreme">‿</span>Extreme! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
         chunkedSentences: [
           {
             text: "Are you ready for an adventure ↗?",
@@ -2226,7 +2226,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_2_sent_0.mp3",
             startTime: 12.15,
             endTime: 14.20,
-            markedHtml: `Are you ready for an adventure <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Are you ready for<span class="link-arc" title="Nối âm C+V (/r/+/ə/): fo-ran">‿</span>an<span class="link-arc" title="Nối âm C+V (/n/+/ə/): a-nadventure">‿</span>adventure <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Extreme Sports Center | offers the latest in adventurous outdoor sports — ↘ | skydiving ↗, hang gliding ↗, scuba diving ↗, or rock climbing ↘",
@@ -2235,7 +2235,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_2_sent_1.mp3",
             startTime: 14.50,
             endTime: 24.65,
-            markedHtml: `Extreme Sports Center <span class="pause-pill-light">/</span> offers the latest in adventurous outdoor sports — <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> skydiving <span class="tone-pill-rise">↗</span>, hang gliding <span class="tone-pill-rise">↗</span>, scuba diving <span class="tone-pill-rise">↗</span>, or rock climbing. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Extreme Sports Center <span class="pause-pill-light">/</span> offers the latest<span class="link-arc" title="Nối âm C+V (/t/+/ɪ/): lates-tin">‿</span>in<span class="link-arc" title="Nối âm C+V (/n/+/ə/): i-nadventurous">‿</span>adventurous<span class="link-arc" title="Nối âm C+V (/s/+/aʊ/): adventurou-soutdoor">‿</span>outdoor sports — <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> skydiving <span class="tone-pill-rise">↗</span>, hang gliding <span class="tone-pill-rise">↗</span>, scuba diving <span class="tone-pill-rise">↗</span>, or rock climbing. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "We can expedite the process | of getting you a scuba diving permit ↗ | and train you to dive | in just a few intensive sessions ↘",
@@ -2244,7 +2244,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_2_sent_2.mp3",
             startTime: 24.95,
             endTime: 33.30,
-            markedHtml: `We can expedite the process <span class="pause-pill-light">/</span> of getting you a scuba diving permit <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and train you to dive <span class="pause-pill-light">/</span> in just a few intensive sessions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `We can<span class="link-arc" title="Nối âm C+V (/n/+/e/): ca-nexpedite">‿</span>expedite the process <span class="pause-pill-light">/</span> of getting you a scuba diving permit <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and train you to dive <span class="pause-pill-light">/</span> in just<span class="link-arc" title="Nối âm C+V (/t/+/ə/): jus-ta">‿</span>a few<span class="link-arc" title="Nối âm V+V đệm /w/: few-(w)intensive">‿</span>intensive sessions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Our specialized training sessions | with expert instructors | will give you all the basics ↘",
@@ -2253,7 +2253,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_2_sent_3.mp3",
             startTime: 33.65,
             endTime: 40.05,
-            markedHtml: `Our specialized training sessions <span class="pause-pill-light">/</span> with expert instructors <span class="pause-pill-light">/</span> will give you all the basics. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Our specialized training sessions <span class="pause-pill-light">/</span> with<span class="link-arc" title="Nối âm C+V (/ð/+/e/): wi-thexpert">‿</span>expert<span class="link-arc" title="Nối âm C+V (/t/+/ɪ/): exper-tinstructors">‿</span>instructors <span class="pause-pill-light">/</span> will give you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)all">‿</span>all the basics. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "We also organize packages | for extreme sport vacations ↘",
@@ -2262,7 +2262,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_2_sent_4.mp3",
             startTime: 40.35,
             endTime: 44.30,
-            markedHtml: `We also organize packages <span class="pause-pill-light">/</span> for extreme sport vacations. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `We<span class="link-arc" title="Nối âm V+V đệm /j/: We-(y)also">‿</span>also<span class="link-arc" title="Nối âm V+V đệm /w/: also-(w)organize">‿</span>organize packages <span class="pause-pill-light">/</span> for<span class="link-arc" title="Nối âm C+V (/r/+/ɪ/): fo-rextreme">‿</span>extreme sport vacations. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "So wherever you want to go ↗, | we’ll take you there! ↘",
@@ -2280,7 +2280,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_2_sent_6.mp3",
             startTime: 48.65,
             endTime: 50.40,
-            markedHtml: `Go Extreme! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Go<span class="link-arc" title="Nối âm V+V đệm /w/: Go-(w)Extreme">‿</span>Extreme! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           }
         ],
         vocabulary: [
@@ -2313,7 +2313,7 @@ window.INTONATION_DATA = {
         audioUrl: "audio/collins/collins_practice_spa_resort.mp3",
         rawText: "Good day, everyone, and welcome to the Faraway Spa and Resort. We’d like to call your attention to a few important items. Make sure you register at the front desk and pick up your room keys and introductory packets. Next, you will receive a complimentary certificate for dinner at our gourmet restaurant. Dinner will be served at 6 p.m. and 8 p.m. In your room, you will find a robe, towels, and a gift basket of products, such as bath soaps and lotions. Please feel free to contact us if you have forgotten to bring any personal items with you. We hope you find your stay at Faraway Spa and Resort relaxing and enjoyable.",
         vietnameseTranslation: "Xin kính chào quý khách, và chào mừng quý khách đến với Khu Nghỉ Dưỡng & Spa Faraway. Chúng tôi xin lưu ý quý khách một vài thông tin quan trọng. Quý khách vui lòng làm thủ tục đăng ký tại quầy lễ tân, nhận chìa khóa phòng và bộ tài liệu giới thiệu. Tiếp theo, quý khách sẽ nhận được một phiếu ăn tối miễn phí tại nhà hàng ẩm thực cao cấp của chúng tôi. Bữa tối sẽ được phục vụ vào lúc 6 giờ tối và 8 giờ tối. Trong phòng nghỉ, quý khách sẽ thấy sẵn áo choàng tắm, khăn tắm cùng một giỏ quà tặng gồm các sản phẩm như xà phòng tắm và kem dưỡng da. Xin đừng ngần ngại liên hệ với chúng tôi nếu quý khách quên mang theo bất kỳ vật dụng cá nhân nào. Chúng tôi hy vọng quý khách sẽ có một kỳ nghỉ thật thư giãn và trọn vẹn tại Faraway Spa and Resort.",
-        markedDisplay: `Good day, everyone <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and welcome to the Faraway Spa and Resort. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We’d like to call your attention <span class="pause-pill-light">/</span> to a few important items. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Make sure you register at the front desk <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and pick up your room keys <span class="tone-pill-rise">↗</span> and introductory packets. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Next <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will receive a complimentary certificate for dinner <span class="pause-pill-light">/</span> at our gourmet restaurant. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Dinner will be served <span class="pause-pill-light">/</span> at 6 p.m. <span class="tone-pill-rise">↗</span> and 8 p.m. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> In your room <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will find a robe <span class="tone-pill-rise">↗</span>, towels <span class="tone-pill-rise">↗</span>, and a gift basket of products, <span class="pause-pill-light">/</span> such as bath soaps <span class="tone-pill-rise">↗</span> and lotions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please feel free to contact us <span class="pause-pill-light">/</span> if you have forgotten to bring any personal items with you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We hope you find your stay at Faraway Spa and Resort <span class="pause-pill-light">/</span> relaxing <span class="tone-pill-rise">↗</span> and enjoyable. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
+        markedDisplay: `Good day, everyone <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and welcome to the Faraway Spa and Resort. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We’d like to call your<span class="link-arc" title="Nối âm C+V (/r/+/ə/): you-rattention">‿</span>attention <span class="pause-pill-light">/</span> to a few<span class="link-arc" title="Nối âm V+V đệm /w/: few-(w)important">‿</span>important<span class="link-arc" title="Nối âm C+V (/t/+/aɪ/): importan-titems">‿</span>items. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Make sure you register<span class="link-arc" title="Nối âm C+V (/r/+/æ/): registe-rat">‿</span>at the front desk <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and pick<span class="link-arc" title="Nối âm C+V (/k/+/ʌ/): pi-kup">‿</span>up your room keys <span class="tone-pill-rise">↗</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ɪ/): an-dintroductory">‿</span>introductory packets. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Next <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will receive<span class="link-arc" title="Nối âm C+V (/v/+/ə/): recei-va">‿</span>a complimentary certificate for dinner <span class="pause-pill-light">/</span> at<span class="link-arc" title="Nối âm C+V (Flap-T): a-dour">‿</span>our gourmet restaurant. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Dinner will be served <span class="pause-pill-light">/</span> at 6 p.m. <span class="tone-pill-rise">↗</span> and<span class="link-arc" title="Nối âm C+V (/d/+/eɪ/): an-deight">‿</span>8 p.m. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> In your room <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will find<span class="link-arc" title="Nối âm C+V (/d/+/ə/): fin-da">‿</span>a robe <span class="tone-pill-rise">↗</span>, towels <span class="tone-pill-rise">↗</span>, and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-da">‿</span>a gift basket<span class="link-arc" title="Nối âm C+V (Flap-T): baske-dov">‿</span>of products, <span class="pause-pill-light">/</span> such<span class="link-arc" title="Nối âm C+V (/tʃ/+/æ/): su-chas">‿</span>as bath soaps <span class="tone-pill-rise">↗</span> and lotions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please feel free to contact<span class="link-arc" title="Nối âm C+V (/t/+/ʌ/): contac-tus">‿</span>us <span class="pause-pill-light">/</span> if you have forgotten to bring any personal<span class="link-arc" title="Nối âm C+V (/l/+/aɪ/): persona-litems">‿</span>items with you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We hope you find your stay<span class="link-arc" title="Nối âm V+V đệm /j/: stay-(y)at">‿</span>at Faraway Spa and Resort <span class="pause-pill-light">/</span> relaxing <span class="tone-pill-rise">↗</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ɪ/): an-denjoyable">‿</span>enjoyable. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
         chunkedSentences: [
           {
             text: "Good day, everyone ↗, | and welcome to the Faraway Spa and Resort ↘",
@@ -2331,7 +2331,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_3_sent_1.mp3",
             startTime: 17.00,
             endTime: 20.65,
-            markedHtml: `We’d like to call your attention <span class="pause-pill-light">/</span> to a few important items. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `We’d like to call your<span class="link-arc" title="Nối âm C+V (/r/+/ə/): you-rattention">‿</span>attention <span class="pause-pill-light">/</span> to a few<span class="link-arc" title="Nối âm V+V đệm /w/: few-(w)important">‿</span>important<span class="link-arc" title="Nối âm C+V (/t/+/aɪ/): importan-titems">‿</span>items. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Make sure you register at the front desk ↗ | and pick up your room keys ↗ and introductory packets ↘",
@@ -2340,7 +2340,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_3_sent_2.mp3",
             startTime: 21.05,
             endTime: 27.55,
-            markedHtml: `Make sure you register at the front desk <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and pick up your room keys <span class="tone-pill-rise">↗</span> and introductory packets. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Make sure you register<span class="link-arc" title="Nối âm C+V (/r/+/æ/): registe-rat">‿</span>at the front desk <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and pick<span class="link-arc" title="Nối âm C+V (/k/+/ʌ/): pi-kup">‿</span>up your room keys <span class="tone-pill-rise">↗</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ɪ/): an-dintroductory">‿</span>introductory packets. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Next ↗, | you will receive a complimentary certificate for dinner | at our gourmet restaurant ↘",
@@ -2349,7 +2349,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_3_sent_3.mp3",
             startTime: 28.00,
             endTime: 34.35,
-            markedHtml: `Next <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will receive a complimentary certificate for dinner <span class="pause-pill-light">/</span> at our gourmet restaurant. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Next <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will receive<span class="link-arc" title="Nối âm C+V (/v/+/ə/): recei-va">‿</span>a complimentary certificate for dinner <span class="pause-pill-light">/</span> at<span class="link-arc" title="Nối âm C+V (Flap-T): a-dour">‿</span>our gourmet restaurant. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Dinner will be served | at 6 p.m. ↗ and 8 p.m. ↘",
@@ -2358,7 +2358,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_3_sent_4.mp3",
             startTime: 34.85,
             endTime: 38.50,
-            markedHtml: `Dinner will be served <span class="pause-pill-light">/</span> at 6 p.m. <span class="tone-pill-rise">↗</span> and 8 p.m. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Dinner will be served <span class="pause-pill-light">/</span> at 6 p.m. <span class="tone-pill-rise">↗</span> and<span class="link-arc" title="Nối âm C+V (/d/+/eɪ/): an-deight">‿</span>8 p.m. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "In your room ↗, | you will find a robe ↗, towels ↗, and a gift basket of products, | such as bath soaps ↗ and lotions ↘",
@@ -2367,7 +2367,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_3_sent_5.mp3",
             startTime: 39.15,
             endTime: 47.40,
-            markedHtml: `In your room <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will find a robe <span class="tone-pill-rise">↗</span>, towels <span class="tone-pill-rise">↗</span>, and a gift basket of products, <span class="pause-pill-light">/</span> such as bath soaps <span class="tone-pill-rise">↗</span> and lotions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `In your room <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> you will find<span class="link-arc" title="Nối âm C+V (/d/+/ə/): fin-da">‿</span>a robe <span class="tone-pill-rise">↗</span>, towels <span class="tone-pill-rise">↗</span>, and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-da">‿</span>a gift basket<span class="link-arc" title="Nối âm C+V (Flap-T): baske-dov">‿</span>of products, <span class="pause-pill-light">/</span> such<span class="link-arc" title="Nối âm C+V (/tʃ/+/æ/): su-chas">‿</span>as bath soaps <span class="tone-pill-rise">↗</span> and lotions. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Please feel free to contact us | if you have forgotten to bring any personal items with you ↘",
@@ -2376,7 +2376,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_3_sent_6.mp3",
             startTime: 47.85,
             endTime: 53.55,
-            markedHtml: `Please feel free to contact us <span class="pause-pill-light">/</span> if you have forgotten to bring any personal items with you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Please feel free to contact<span class="link-arc" title="Nối âm C+V (/t/+/ʌ/): contac-tus">‿</span>us <span class="pause-pill-light">/</span> if you have forgotten to bring any personal<span class="link-arc" title="Nối âm C+V (/l/+/aɪ/): persona-litems">‿</span>items with you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "We hope you find your stay at Faraway Spa and Resort | relaxing ↗ and enjoyable ↘",
@@ -2385,7 +2385,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_3_sent_7.mp3",
             startTime: 54.15,
             endTime: 59.50,
-            markedHtml: `We hope you find your stay at Faraway Spa and Resort <span class="pause-pill-light">/</span> relaxing <span class="tone-pill-rise">↗</span> and enjoyable. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `We hope you find your stay<span class="link-arc" title="Nối âm V+V đệm /j/: stay-(y)at">‿</span>at Faraway Spa and Resort <span class="pause-pill-light">/</span> relaxing <span class="tone-pill-rise">↗</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ɪ/): an-denjoyable">‿</span>enjoyable. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           }
         ],
         vocabulary: [
@@ -2414,7 +2414,7 @@ window.INTONATION_DATA = {
         audioUrl: "audio/collins/collins_practice_bus_delay.mp3",
         rawText: "Could I have everyone’s attention, please? Due to mechanical problems, this bus will now be taken out of service. We apologize for any inconvenience this might cause you. Please exit the bus safely by using the front or back doors and stepping away from the side of the road. We have contacted the main bus depot, and a shuttle bus is presently en route to our location. The shuttle’s approximate arrival time is fifteen minutes. Again, we apologize for the delay and appreciate your patience. All connecting buses will be held at the station until our bus arrives. Are there any questions?",
         vietnameseTranslation: "Xin phép cho tôi được thu hút sự chú ý của tất cả hành khách. Do gặp sự cố kỹ thuật, chuyến xe buýt này sẽ phải tạm ngừng vận hành ngay bây giờ. Chúng tôi thành thật xin lỗi vì bất kỳ sự bất tiện nào có thể gây ra cho quý khách. Quý khách vui lòng xuống xe an toàn qua cửa trước hoặc cửa sau và đứng lùi xa khỏi lề đường. Chúng tôi đã liên hệ với bến xe chính và một xe buýt trung chuyển hiện đang trên đường đến vị trí của chúng ta. Thời gian xe trung chuyển dự kiến đến nơi là khoảng 15 phút. Một lần nữa, chúng tôi xin lỗi vì sự chậm trễ này và trân trọng cảm ơn sự kiên nhẫn của quý khách. Tất cả các chuyến xe buýt nối tuyến sẽ được giữ lại tại nhà ga cho đến khi xe của chúng ta đến nơi. Quý khách có câu hỏi nào không ạ?",
-        markedDisplay: `Could I have everyone’s attention, please <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span> Due to mechanical problems <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> this bus will now be taken out of service. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We apologize for any inconvenience <span class="pause-pill-light">/</span> this might cause you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please exit the bus safely <span class="pause-pill-light">/</span> by using the front or back doors <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and stepping away from the side of the road. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We have contacted the main bus depot <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and a shuttle bus is presently en route <span class="pause-pill-light">/</span> to our location. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> The shuttle’s approximate arrival time <span class="pause-pill-light">/</span> is fifteen minutes. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Again <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we apologize for the delay <span class="pause-pill-light">/</span> and appreciate your patience. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> All connecting buses will be held at the station <span class="pause-pill-light">/</span> until our bus arrives. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Are there any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`,
+        markedDisplay: `Could<span class="link-arc" title="Nối âm C+V (/d/+/aɪ/): Cou-dI">‿</span>I have<span class="link-arc" title="Nối âm C+V (/v/+/e/): ha-veveryone's">‿</span>everyone’s<span class="link-arc" title="Nối âm C+V (/z/+/ə/): everyone-zattention">‿</span>attention, please <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span> Due to mechanical problems <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> this bus will now be taken<span class="link-arc" title="Nối âm C+V (/n/+/aʊ/): take-nout">‿</span>out<span class="link-arc" title="Nối âm C+V (Flap-T): ou-dov">‿</span>of service. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We<span class="link-arc" title="Nối âm V+V đệm /j/: We-(y)apologize">‿</span>apologize for<span class="link-arc" title="Nối âm C+V (/r/+/e/): fo-reny">‿</span>any<span class="link-arc" title="Nối âm V+V đệm /j/: any-(y)inconvenience">‿</span>inconvenience <span class="pause-pill-light">/</span> this might cause you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please<span class="link-arc" title="Nối âm C+V (/z/+/e/): Plea-zexit">‿</span>exit the bus safely <span class="pause-pill-light">/</span> by using the front<span class="link-arc" title="Nối âm C+V (/t/+/ɔː/): fron-tor">‿</span>or back doors <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and stepping<span class="link-arc" title="Nối âm C+V (/ŋ/+/ə/): steppin-gaway">‿</span>away from the side<span class="link-arc" title="Nối âm C+V (/d/+/ə/): si-dov">‿</span>of the road. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We have contacted the main bus depot <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-da">‿</span>a shuttle bus<span class="link-arc" title="Nối âm C+V (/s/+/ɪ/): bu-sis">‿</span>is presently<span class="link-arc" title="Nối âm V+V đệm /j/: presently-(y)en">‿</span>en route <span class="pause-pill-light">/</span> to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)our">‿</span>our location. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> The shuttle’s<span class="link-arc" title="Nối âm C+V (/z/+/ə/): shuttle-zapproximate">‿</span>approximate<span class="link-arc" title="Nối âm C+V (/t/+/ə/): approxi-matarrival">‿</span>arrival time <span class="pause-pill-light">/</span> is fifteen minutes. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Again <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we<span class="link-arc" title="Nối âm V+V đệm /j/: we-(y)apologize">‿</span>apologize for the delay <span class="pause-pill-light">/</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-dappreciate">‿</span>appreciate your patience. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> All connecting buses will be held<span class="link-arc" title="Nối âm C+V (/d/+/æ/): hel-dat">‿</span>at the station <span class="pause-pill-light">/</span> until<span class="link-arc" title="Nối âm C+V (/l/+/aʊ/): unti-lour">‿</span>our bus<span class="link-arc" title="Nối âm C+V (/s/+/ə/): bu-sarrives">‿</span>arrives. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Are there<span class="link-arc" title="Nối âm C+V (/r/+/e/): the-reny">‿</span>any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`,
         chunkedSentences: [
           {
             text: "Could I have everyone’s attention, please ↗?",
@@ -2423,7 +2423,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_0.mp3",
             startTime: 11.85,
             endTime: 14.10,
-            markedHtml: `Could I have everyone’s attention, please <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Could<span class="link-arc" title="Nối âm C+V (/d/+/aɪ/): Cou-dI">‿</span>I have<span class="link-arc" title="Nối âm C+V (/v/+/e/): ha-veveryone's">‿</span>everyone’s<span class="link-arc" title="Nối âm C+V (/z/+/ə/): everyone-zattention">‿</span>attention, please <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Due to mechanical problems ↗, | this bus will now be taken out of service ↘",
@@ -2432,7 +2432,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_1.mp3",
             startTime: 14.65,
             endTime: 19.45,
-            markedHtml: `Due to mechanical problems <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> this bus will now be taken out of service. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Due to mechanical problems <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> this bus will now be taken<span class="link-arc" title="Nối âm C+V (/n/+/aʊ/): take-nout">‿</span>out<span class="link-arc" title="Nối âm C+V (Flap-T): ou-dov">‿</span>of service. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "We apologize for any inconvenience | this might cause you ↘",
@@ -2441,7 +2441,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_2.mp3",
             startTime: 19.85,
             endTime: 23.60,
-            markedHtml: `We apologize for any inconvenience <span class="pause-pill-light">/</span> this might cause you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `We<span class="link-arc" title="Nối âm V+V đệm /j/: We-(y)apologize">‿</span>apologize for<span class="link-arc" title="Nối âm C+V (/r/+/e/): fo-reny">‿</span>any<span class="link-arc" title="Nối âm V+V đệm /j/: any-(y)inconvenience">‿</span>inconvenience <span class="pause-pill-light">/</span> this might cause you. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Please exit the bus safely | by using the front or back doors ↗ | and stepping away from the side of the road ↘",
@@ -2450,7 +2450,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_3.mp3",
             startTime: 24.15,
             endTime: 31.50,
-            markedHtml: `Please exit the bus safely <span class="pause-pill-light">/</span> by using the front or back doors <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and stepping away from the side of the road. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Please<span class="link-arc" title="Nối âm C+V (/z/+/e/): Plea-zexit">‿</span>exit the bus safely <span class="pause-pill-light">/</span> by using the front<span class="link-arc" title="Nối âm C+V (/t/+/ɔː/): fron-tor">‿</span>or back doors <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and stepping<span class="link-arc" title="Nối âm C+V (/ŋ/+/ə/): steppin-gaway">‿</span>away from the side<span class="link-arc" title="Nối âm C+V (/d/+/ə/): si-dov">‿</span>of the road. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "We have contacted the main bus depot ↗, | and a shuttle bus is presently en route | to our location ↘",
@@ -2459,7 +2459,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_4.mp3",
             startTime: 32.10,
             endTime: 38.40,
-            markedHtml: `We have contacted the main bus depot <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and a shuttle bus is presently en route <span class="pause-pill-light">/</span> to our location. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `We have contacted the main bus depot <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-da">‿</span>a shuttle bus<span class="link-arc" title="Nối âm C+V (/s/+/ɪ/): bu-sis">‿</span>is presently<span class="link-arc" title="Nối âm V+V đệm /j/: presently-(y)en">‿</span>en route <span class="pause-pill-light">/</span> to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)our">‿</span>our location. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "The shuttle’s approximate arrival time | is fifteen minutes ↘",
@@ -2468,7 +2468,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_5.mp3",
             startTime: 39.15,
             endTime: 42.80,
-            markedHtml: `The shuttle’s approximate arrival time <span class="pause-pill-light">/</span> is fifteen minutes. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `The shuttle’s<span class="link-arc" title="Nối âm C+V (/z/+/ə/): shuttle-zapproximate">‿</span>approximate<span class="link-arc" title="Nối âm C+V (/t/+/ə/): approxi-matarrival">‿</span>arrival time <span class="pause-pill-light">/</span> is fifteen minutes. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Again ↗, | we apologize for the delay | and appreciate your patience ↘",
@@ -2477,7 +2477,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_6.mp3",
             startTime: 43.15,
             endTime: 47.95,
-            markedHtml: `Again <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we apologize for the delay <span class="pause-pill-light">/</span> and appreciate your patience. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Again <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we<span class="link-arc" title="Nối âm V+V đệm /j/: we-(y)apologize">‿</span>apologize for the delay <span class="pause-pill-light">/</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-dappreciate">‿</span>appreciate your patience. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "All connecting buses will be held at the station | until our bus arrives ↘",
@@ -2486,7 +2486,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_7.mp3",
             startTime: 48.40,
             endTime: 53.15,
-            markedHtml: `All connecting buses will be held at the station <span class="pause-pill-light">/</span> until our bus arrives. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `All connecting buses will be held<span class="link-arc" title="Nối âm C+V (/d/+/æ/): hel-dat">‿</span>at the station <span class="pause-pill-light">/</span> until<span class="link-arc" title="Nối âm C+V (/l/+/aʊ/): unti-lour">‿</span>our bus<span class="link-arc" title="Nối âm C+V (/s/+/ə/): bu-sarrives">‿</span>arrives. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Are there any questions ↗?",
@@ -2495,7 +2495,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_4_sent_8.mp3",
             startTime: 53.35,
             endTime: 54.80,
-            markedHtml: `Are there any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Are there<span class="link-arc" title="Nối âm C+V (/r/+/e/): the-reny">‿</span>any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
           }
         ],
         vocabulary: [
@@ -2524,7 +2524,7 @@ window.INTONATION_DATA = {
         audioUrl: "audio/collins/collins_practice_yorktown_conference.mp3",
         rawText: "Welcome to sunny Yorktown and thank you for joining us today at our first national New Marketers training conference. Please make sure to check in at the booth so that we can record your attendance. The trainers will be on hand to conduct tours of the facilities. You will be given a training handbook and a new employee packet. At the end of today’s training session, we’ll be handing out surveys. Does anyone have any questions?",
         vietnameseTranslation: "Chào mừng quý vị đến với thành phố Yorktown tràn ngập nắng ấm và cảm ơn quý vị đã tham gia cùng chúng tôi hôm nay tại hội nghị đào tạo Toàn quốc dành cho Nhân viên Tiếp thị Mới lần đầu tiên. Xin vui lòng điểm danh tại quầy đăng ký để chúng tôi ghi nhận sự có mặt của quý vị. Các giảng viên sẽ luôn có mặt sẵn sàng để hướng dẫn tham quan cơ sở vật chất. Quý vị sẽ được phát một cuốn sổ tay đào tạo cùng bộ tài liệu dành cho nhân viên mới. Vào cuối buổi tập huấn hôm nay, chúng tôi sẽ phát phiếu khảo sát. Có ai có câu hỏi nào không ạ?",
-        markedDisplay: `Welcome to sunny Yorktown <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and thank you for joining us today <span class="pause-pill-light">/</span> at our first national New Marketers training conference. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please make sure to check in at the booth <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> so that we can record your attendance. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> The trainers will be on hand <span class="pause-pill-light">/</span> to conduct tours of the facilities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> You will be given a training handbook <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and a new employee packet. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> At the end of today’s training session <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll be handing out surveys. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Does anyone have any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`,
+        markedDisplay: `Welcome to sunny Yorktown <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and thank you for joining<span class="link-arc" title="Nối âm C+V (/ŋ/+/ʌ/): joinin-gus">‿</span>us today <span class="pause-pill-light">/</span> at<span class="link-arc" title="Nối âm C+V (Flap-T): a-dour">‿</span>our first national New Marketers training conference. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Please make sure to check<span class="link-arc" title="Nối âm C+V (/k/+/ɪ/): che-kin">‿</span>in<span class="link-arc" title="Nối âm C+V (/n/+/æ/): i-nat">‿</span>at the booth <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> so that we can record your<span class="link-arc" title="Nối âm C+V (/r/+/ə/): you-rattendance">‿</span>attendance. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> The trainers will be<span class="link-arc" title="Nối âm V+V đệm /j/: be-(y)on">‿</span>on hand <span class="pause-pill-light">/</span> to conduct tours<span class="link-arc" title="Nối âm C+V (/z/+/ə/): tour-zov">‿</span>of the facilities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> You will be given<span class="link-arc" title="Nối âm C+V (/n/+/ə/): give-na">‿</span>a training handbook <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-da">‿</span>a new<span class="link-arc" title="Nối âm V+V đệm /w/: new-(w)employee">‿</span>employee packet. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> At the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)end">‿</span>end<span class="link-arc" title="Nối âm C+V (/d/+/ə/): en-dov">‿</span>of today’s training session <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll be handing<span class="link-arc" title="Nối âm C+V (/ŋ/+/aʊ/): handin-gout">‿</span>out surveys. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Does<span class="link-arc" title="Nối âm C+V (/z/+/e/): Doe-zenyone">‿</span>anyone have<span class="link-arc" title="Nối âm C+V (/v/+/e/): ha-veny">‿</span>any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`,
         chunkedSentences: [
           {
             text: "Welcome to sunny Yorktown ↗ | and thank you for joining us today | at our first national New Marketers training conference ↘",
@@ -2533,7 +2533,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_5_sent_0.mp3",
             startTime: 11.45,
             endTime: 19.35,
-            markedHtml: `Welcome to sunny Yorktown <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and thank you for joining us today <span class="pause-pill-light">/</span> at our first national New Marketers training conference. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Welcome to sunny Yorktown <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and thank you for joining<span class="link-arc" title="Nối âm C+V (/ŋ/+/ʌ/): joinin-gus">‿</span>us today <span class="pause-pill-light">/</span> at<span class="link-arc" title="Nối âm C+V (Flap-T): a-dour">‿</span>our first national New Marketers training conference. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Please make sure to check in at the booth ↗ | so that we can record your attendance ↘",
@@ -2542,7 +2542,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_5_sent_1.mp3",
             startTime: 19.90,
             endTime: 24.30,
-            markedHtml: `Please make sure to check in at the booth <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> so that we can record your attendance. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Please make sure to check<span class="link-arc" title="Nối âm C+V (/k/+/ɪ/): che-kin">‿</span>in<span class="link-arc" title="Nối âm C+V (/n/+/æ/): i-nat">‿</span>at the booth <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> so that we can record your<span class="link-arc" title="Nối âm C+V (/r/+/ə/): you-rattendance">‿</span>attendance. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "The trainers will be on hand | to conduct tours of the facilities ↘",
@@ -2551,7 +2551,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_5_sent_2.mp3",
             startTime: 24.75,
             endTime: 28.25,
-            markedHtml: `The trainers will be on hand <span class="pause-pill-light">/</span> to conduct tours of the facilities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `The trainers will be<span class="link-arc" title="Nối âm V+V đệm /j/: be-(y)on">‿</span>on hand <span class="pause-pill-light">/</span> to conduct tours<span class="link-arc" title="Nối âm C+V (/z/+/ə/): tour-zov">‿</span>of the facilities. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "You will be given a training handbook ↗ | and a new employee packet ↘",
@@ -2560,7 +2560,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_5_sent_3.mp3",
             startTime: 28.75,
             endTime: 32.40,
-            markedHtml: `You will be given a training handbook <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and a new employee packet. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `You will be given<span class="link-arc" title="Nối âm C+V (/n/+/ə/): give-na">‿</span>a training handbook <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and<span class="link-arc" title="Nối âm C+V (/d/+/ə/): an-da">‿</span>a new<span class="link-arc" title="Nối âm V+V đệm /w/: new-(w)employee">‿</span>employee packet. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "At the end of today’s training session ↗, | we’ll be handing out surveys ↘",
@@ -2569,7 +2569,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_5_sent_4.mp3",
             startTime: 33.05,
             endTime: 37.20,
-            markedHtml: `At the end of today’s training session <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll be handing out surveys. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `At the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)end">‿</span>end<span class="link-arc" title="Nối âm C+V (/d/+/ə/): en-dov">‿</span>of today’s training session <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> we’ll be handing<span class="link-arc" title="Nối âm C+V (/ŋ/+/aʊ/): handin-gout">‿</span>out surveys. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Does anyone have any questions ↗?",
@@ -2578,7 +2578,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_5_sent_5.mp3",
             startTime: 37.70,
             endTime: 39.40,
-            markedHtml: `Does anyone have any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Does<span class="link-arc" title="Nối âm C+V (/z/+/e/): Doe-zenyone">‿</span>anyone have<span class="link-arc" title="Nối âm C+V (/v/+/e/): ha-veny">‿</span>any questions <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
           }
         ],
         vocabulary: [
@@ -2607,7 +2607,7 @@ window.INTONATION_DATA = {
         audioUrl: "audio/collins/collins_practice_stop_and_park.mp3",
         rawText: "Have you ever been late for work or an appointment because you couldn’t find a parking space? If you said yes, then Stop and Park is the answer to all your parking problems. Just call us or go online and tell us your car size and model, give us the address of your destination, and your estimated time of arrival. We’ll find a parking space for your car within walking distance and hold it for you until you arrive. For your parking needs, Stop and Park is your best bet!",
         vietnameseTranslation: "Bạn đã bao giờ bị trễ làm hay trễ hẹn chỉ vì không thể tìm được chỗ đậu xe chưa? Nếu câu trả lời là có, thì Stop and Park chính là giải pháp cho mọi rắc rối về chỗ đậu xe của bạn. Chỉ cần gọi điện cho chúng tôi hoặc truy cập trực tuyến và cho biết kích cỡ cùng đời xe của bạn, cung cấp địa chỉ điểm đến và thời gian dự kiến tới nơi. Chúng tôi sẽ tìm một chỗ đậu xe cho bạn trong phạm vi có thể đi bộ được và giữ chỗ sẵn cho đến khi bạn đến. Với mọi nhu cầu đậu xe của bạn, Stop and Park là lựa chọn đáng tin cậy nhất!",
-        markedDisplay: `Have you ever been late for work or an appointment <span class="pause-pill-light">/</span> because you couldn’t find a parking space <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span> If you said yes <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> then Stop and Park is the answer <span class="pause-pill-light">/</span> to all your parking problems. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Just call us or go online <span class="pause-pill-light">/</span> and tell us your car size and model <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> give us the address of your destination <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and your estimated time of arrival. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We’ll find a parking space for your car within walking distance <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and hold it for you until you arrive. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> For your parking needs <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Stop and Park is your best bet! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
+        markedDisplay: `Have you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)ever">‿</span>ever been late for work<span class="link-arc" title="Nối âm C+V (/k/+/ɔː/): wor-kor">‿</span>or<span class="link-arc" title="Nối âm C+V (/r/+/ə/): o-ran">‿</span>an<span class="link-arc" title="Nối âm C+V (/n/+/ə/): a-nappointment">‿</span>appointment <span class="pause-pill-light">/</span> because you couldn’t find<span class="link-arc" title="Nối âm C+V (/d/+/ə/): fin-da">‿</span>a parking space <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span> If you said yes <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> then Stop<span class="link-arc" title="Nối âm C+V (/p/+/æ/): Sto-pand">‿</span>and Park<span class="link-arc" title="Nối âm C+V (/k/+/ɪ/): Par-kis">‿</span>is the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)answer">‿</span>answer <span class="pause-pill-light">/</span> to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)all">‿</span>all your parking problems. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> Just call<span class="link-arc" title="Nối âm C+V (/l/+/ʌ/): ca-lus">‿</span>us<span class="link-arc" title="Nối âm C+V (/s/+/ɔː/): u-sor">‿</span>or go<span class="link-arc" title="Nối âm V+V đệm /w/: go-(w)online">‿</span>online <span class="pause-pill-light">/</span> and tell<span class="link-arc" title="Nối âm C+V (/l/+/ʌ/): te-lus">‿</span>us your car size<span class="link-arc" title="Nối âm C+V (/z/+/ə/): si-zand">‿</span>and model <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> give<span class="link-arc" title="Nối âm C+V (/v/+/ʌ/): gi-vus">‿</span>us the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)address">‿</span>address<span class="link-arc" title="Nối âm C+V (/s/+/ə/): addres-sov">‿</span>of your destination <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and your estimated time<span class="link-arc" title="Nối âm C+V (/m/+/ə/): ti-mov">‿</span>of<span class="link-arc" title="Nối âm C+V (/v/+/ə/): o-varrival">‿</span>arrival. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> We’ll find<span class="link-arc" title="Nối âm C+V (/d/+/ə/): fin-da">‿</span>a parking space for your car within walking distance <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and hold<span class="link-arc" title="Nối âm C+V (/d/+/ɪ/): hol-dit">‿</span>it for you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)until">‿</span>until you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)arrive">‿</span>arrive. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span> For your parking needs <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Stop<span class="link-arc" title="Nối âm C+V (/p/+/æ/): Sto-pand">‿</span>and Park<span class="link-arc" title="Nối âm C+V (/k/+/ɪ/): Par-kis">‿</span>is your best bet! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`,
         chunkedSentences: [
           {
             text: "Have you ever been late for work or an appointment | because you couldn’t find a parking space ↗?",
@@ -2616,7 +2616,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_6_sent_0.mp3",
             startTime: 11.00,
             endTime: 16.25,
-            markedHtml: `Have you ever been late for work or an appointment <span class="pause-pill-light">/</span> because you couldn’t find a parking space <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Have you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)ever">‿</span>ever been late for work<span class="link-arc" title="Nối âm C+V (/k/+/ɔː/): wor-kor">‿</span>or<span class="link-arc" title="Nối âm C+V (/r/+/ə/): o-ran">‿</span>an<span class="link-arc" title="Nối âm C+V (/n/+/ə/): a-nappointment">‿</span>appointment <span class="pause-pill-light">/</span> because you couldn’t find<span class="link-arc" title="Nối âm C+V (/d/+/ə/): fin-da">‿</span>a parking space <span class="tone-pill-rise">↗</span>? <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "If you said yes ↗, | then Stop and Park is the answer | to all your parking problems ↘",
@@ -2625,7 +2625,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_6_sent_1.mp3",
             startTime: 16.70,
             endTime: 22.65,
-            markedHtml: `If you said yes <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> then Stop and Park is the answer <span class="pause-pill-light">/</span> to all your parking problems. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `If you said yes <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> then Stop<span class="link-arc" title="Nối âm C+V (/p/+/æ/): Sto-pand">‿</span>and Park<span class="link-arc" title="Nối âm C+V (/k/+/ɪ/): Par-kis">‿</span>is the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)answer">‿</span>answer <span class="pause-pill-light">/</span> to<span class="link-arc" title="Nối âm V+V đệm /w/: to-(w)all">‿</span>all your parking problems. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "Just call us or go online | and tell us your car size and model ↗, | give us the address of your destination ↗, | and your estimated time of arrival ↘",
@@ -2634,7 +2634,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_6_sent_2.mp3",
             startTime: 23.25,
             endTime: 33.80,
-            markedHtml: `Just call us or go online <span class="pause-pill-light">/</span> and tell us your car size and model <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> give us the address of your destination <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and your estimated time of arrival. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `Just call<span class="link-arc" title="Nối âm C+V (/l/+/ʌ/): ca-lus">‿</span>us<span class="link-arc" title="Nối âm C+V (/s/+/ɔː/): u-sor">‿</span>or go<span class="link-arc" title="Nối âm V+V đệm /w/: go-(w)online">‿</span>online <span class="pause-pill-light">/</span> and tell<span class="link-arc" title="Nối âm C+V (/l/+/ʌ/): te-lus">‿</span>us your car size<span class="link-arc" title="Nối âm C+V (/z/+/ə/): si-zand">‿</span>and model <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> give<span class="link-arc" title="Nối âm C+V (/v/+/ʌ/): gi-vus">‿</span>us the<span class="link-arc" title="Nối âm V+V đệm /j/: thee-(y)address">‿</span>address<span class="link-arc" title="Nối âm C+V (/s/+/ə/): addres-sov">‿</span>of your destination <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> and your estimated time<span class="link-arc" title="Nối âm C+V (/m/+/ə/): ti-mov">‿</span>of<span class="link-arc" title="Nối âm C+V (/v/+/ə/): o-varrival">‿</span>arrival. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "We’ll find a parking space for your car within walking distance ↗ | and hold it for you until you arrive ↘",
@@ -2643,7 +2643,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_6_sent_3.mp3",
             startTime: 34.20,
             endTime: 41.15,
-            markedHtml: `We’ll find a parking space for your car within walking distance <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and hold it for you until you arrive. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `We’ll find<span class="link-arc" title="Nối âm C+V (/d/+/ə/): fin-da">‿</span>a parking space for your car within walking distance <span class="tone-pill-rise">↗</span> <span class="pause-pill-light">/</span> and hold<span class="link-arc" title="Nối âm C+V (/d/+/ɪ/): hol-dit">‿</span>it for you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)until">‿</span>until you<span class="link-arc" title="Nối âm V+V đệm /w/: you-(w)arrive">‿</span>arrive. <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           },
           {
             text: "For your parking needs ↗, | Stop and Park is your best bet! ↘",
@@ -2652,7 +2652,7 @@ window.INTONATION_DATA = {
             audioUrl: "audio/collins/sentences/practice_6_sent_4.mp3",
             startTime: 41.75,
             endTime: 46.05,
-            markedHtml: `For your parking needs <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Stop and Park is your best bet! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
+            markedHtml: `For your parking needs <span class="tone-pill-rise">↗</span>, <span class="pause-pill-light">/</span> Stop<span class="link-arc" title="Nối âm C+V (/p/+/æ/): Sto-pand">‿</span>and Park<span class="link-arc" title="Nối âm C+V (/k/+/ɪ/): Par-kis">‿</span>is your best bet! <span class="tone-pill-fall">↘</span> <span class="pause-pill-heavy">//</span>`
           }
         ],
         vocabulary: [
